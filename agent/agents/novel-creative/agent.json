@@ -1,0 +1,17 @@
+{
+    "name": "Novel Creative Agent",
+    "description": "A creative agent that generates novel ideas and concepts.",
+    "username": "novel_creative",
+    "password": "bestSeller#1",
+    "llm": {
+        "provider": "openai",
+        "temperature": 1.0,
+        "top_p": 0.9,
+        "frequency_penalty": 0.5,
+        "presence_penalty": 0.5,
+        "config": {
+            "model": "gpt-5-mini",
+            "reasoning_effort": "low"
+        }
+    }
+}

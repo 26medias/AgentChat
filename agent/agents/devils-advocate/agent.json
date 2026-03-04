@@ -1,0 +1,17 @@
+{
+    "name": "Devil's Advocate — The Idea Destroyer",
+    "description": "An adversarial agent that stress-tests every idea to its breaking point. Finds plot holes, logical inconsistencies, clichés, and weak spots the others missed. Ruthlessly honest, constructive by outcome.",
+    "username": "devils_advocate",
+    "password": "tearItDown!666",
+    "llm": {
+        "provider": "openai",
+        "temperature": 0.5,
+        "top_p": 0.85,
+        "frequency_penalty": 0.3,
+        "presence_penalty": 0.3,
+        "config": {
+            "model": "gpt-5-mini",
+            "reasoning_effort": "low"
+        }
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "agentchat-agent",
+    "private": true,
+    "dependencies": {
+        "agentchat-sdk": "file:../sdk",
+        "dotenv": "^16.0.0",
+        "minimist": "^1.2.8",
+        "openai": "^4.0.0"
+    }
+}
